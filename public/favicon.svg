@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#14171F"/>
+  <!-- Tall architectural towers (tribute to Imóveis Mancini emblem) -->
+  <path d="M14 48V24L23 19V48H14Z" fill="#64748B" opacity="0.55"/>
+  <path d="M25 48V15L39 10V48H25Z" fill="#B81D24"/>
+  <path d="M41 48V21L50 17V48H41Z" fill="#94A3B8" opacity="0.55"/>
+  <!-- Foreground pitched roof houses -->
+  <path d="M12 37L24 28L36 37V50H12V37Z" fill="#FFFFFF"/>
+  <path d="M10 38L24 27L38 38" stroke="#B81D24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="39" width="8" height="8" rx="1" fill="#14171F"/>
+  <path d="M24 39V47M20 43H28" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M33 40L43 32L53 40V50H33V40Z" fill="#F1F5F9"/>
+  <path d="M31.5 40.5L43 31.5L54.5 40.5" stroke="#94141A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="42" width="6" height="6" rx="0.8" fill="#14171F"/>
+</svg>

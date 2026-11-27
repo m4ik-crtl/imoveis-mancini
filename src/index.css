@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-crimson: #b81d24;
+    --brand-crimson-dark: #94141a;
+    --brand-crimson-soft: #fdf2f2;
+    --ink-primary: #14171f;
+    --ink-secondary: #4a505c;
+    --surface-canvas: #f8f7f4;
+    --surface-card: #ffffff;
+    --border-subtle: #e6e3dc;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  .font-serif-accent {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Custom range slider for financing simulator */
+input[type='range'].mancini-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e5e2db;
+  outline: none;
+}
+
+input[type='range'].mancini-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #b81d24;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(184, 29, 36, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].mancini-range::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type='range'].mancini-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #b81d24;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(184, 29, 36, 0.35);
+  cursor: pointer;
+}
+
+/* Hide scrollbars cleanly for horizontal pill rows on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
